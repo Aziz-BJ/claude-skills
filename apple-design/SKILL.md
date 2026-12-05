@@ -133,7 +133,7 @@ function project(initialVelocity /* px/s */, decelerationRate = 0.998) {
 
 const projectedEndpoint = currentPosition + project(releaseVelocity);
 const target = nearestSnapPoint(projectedEndpoint);   // choose target from the projection
-animateSpringTo(target, { velocity: releaseVelocity }); // then hand off velocity (`5)
+animateSpringTo(target, { velocity: releaseVelocity }); // then hand off velocity (§5)
 ```
 
 Note: the physics-textbook `v²/(2·decel)` is *not* what Apple ships — use the exponential-decay form above. This is the standard behavior in good bottom-sheets and carousels (Vaul, Embla).
